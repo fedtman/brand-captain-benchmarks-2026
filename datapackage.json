@@ -1,0 +1,15 @@
+{
+  "name": "brand-captain-2026-benchmarks",
+  "title": "Brand Captain 2026 Industry Benchmarks & Reference Index",
+  "version": "2026.12",
+  "homepage": "https://thebrandcaptain.com/",
+  "license": "CC-BY-4.0",
+  "generated_at": "2026-12-17T20:15:18-07:00",
+  "resources": [
+    {
+      "name": "benchmarks",
+      "path": "benchmarks.csv",
+      "format": "csv"
+    }
+  ]
+}
